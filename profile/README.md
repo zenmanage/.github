@@ -18,6 +18,7 @@ Zenmanage is a feature flag and remote configuration platform. Roll out features
 | .NET | [zenmanage-dotnet](https://github.com/zenmanage/zenmanage-dotnet) |
 | PHP | [zenmanage-php](https://github.com/zenmanage/zenmanage-php) |
 | Python | [zenmanage-python](https://github.com/zenmanage/zenmanage-python) |
+| Ruby | [zenmanage-ruby](https://github.com/zenmanage/zenmanage-ruby) |
 
 ### Web
 
