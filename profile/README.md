@@ -6,6 +6,15 @@ Zenmanage is a feature flag and remote configuration platform. Roll out features
 - [Documentation](https://zenmanage.com/developers)
 - [Quickstarts](https://zenmanage.com/developers/quickstarts)
 
+## AI agents
+
+Let your coding assistant work with your flags.
+
+| What | Where |
+| --- | --- |
+| MCP server (hosted, nothing to install) | [Setup guide](https://zenmanage.com/developers/reference/mcp-server) |
+| Guidance your agent can follow: skill, rules file, `AGENTS.md` snippet or prompt | [agent-kit](https://github.com/zenmanage/agent-kit) |
+
 ## SDKs
 
 ### Backend
